@@ -1,1 +1,1 @@
-# Welcome to the Galactic Lions TeamCode Database
+# Galactic Lions TeamCode Database 
