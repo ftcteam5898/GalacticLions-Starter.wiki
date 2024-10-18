@@ -5,3 +5,5 @@
 **Welcome to the Lakeview Robotics Code Respiratory! This space is primarily built for our dedicated programmers of our teams.**
 
 ## Questions or Need Help?
+Please ask/email one of our coaches or team member.
+You can also check the [FTC Documentation](https://ftc-docs.firstinspires.org/en/latest/)
